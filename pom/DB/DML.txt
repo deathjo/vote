@@ -1,0 +1,6 @@
+INSERT INTO vote_item (vote_ID, vote_name)
+VALUES (1, '電腦'), (2, '滑鼠');
+INSERT INTO vote_record (id, voter,vote_item_id)
+VALUES (1, 'Leo',1), (2, 'Sandy',1), (3, 'Sandy',2), (4, 'Randy',2), (5, 'RSY',1);
+SELECT * FROM vote_record;
+SELECT * FROM vote_item;

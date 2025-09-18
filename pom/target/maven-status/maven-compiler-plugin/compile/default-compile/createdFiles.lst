@@ -1,0 +1,4 @@
+training\web\DemoApplication.class
+training\web\User.class
+training\web\UserController.class
+training\web\UserRepository.class
